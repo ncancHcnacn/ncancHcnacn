@@ -1,6 +1,4 @@
-# Nicolas Canchel — Étudiant à 42 Le Havre
-
-Étudiant en développement, je m'intéresse au C, à Python, au système et à la sécurité.
+# Nicolas — Étudiant à 42 Le Havre
 
 ## 🛠️ Technologies
 
