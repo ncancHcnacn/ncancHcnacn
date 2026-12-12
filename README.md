@@ -27,7 +27,7 @@
 </table>
 <img src="assets/banner-proj.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
-- **[HACKATON]** [TRANSDEV x 42 : App Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) : application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention).
+- **[HACKATON]** [TRANSDEV LeHavre x 42 : App Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) : application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention).
 - **[CURSUS]** [ft_libft](https://github.com/ncancHcnacn/ft_libft) : réimplémentation de la libc en C.
 - **[CURSUS]** [ft_printf](https://github.com/ncancHcnacn/ft_printf) : réimplémentation de printf en C.
 - **[CURSUS]** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) : lecture d'un fichier ligne par ligne.
