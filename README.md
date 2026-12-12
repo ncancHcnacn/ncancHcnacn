@@ -1,6 +1,6 @@
 # Nicolas — Étudiant à 42 Le Havre
 
-## 🛠️ Technologies
+<img src="assets/banner-tech.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
 <img src="https://skillicons.dev/icons?i=c" height="20"> **C** : bas niveau, mémoire, algorithmes<br>
 <img src="https://skillicons.dev/icons?i=py" height="20"> **Python** : scripts, POO, jeux<br>
@@ -10,7 +10,7 @@
 <img src="https://skillicons.dev/icons?i=vim" height="20"> **Vim** : éditeur au clavier<br>
 <img src="https://skillicons.dev/icons?i=html" height="20"> **HTML** : structure des pages web
 
-<img src="assets/banner.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
+<img src="assets/banner-proj.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
 - **[HACKATON]** [TRANSDEV x 42 : App Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) : application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention).
 - **[CURSUS]** [ft_libft](https://github.com/ncancHcnacn/ft_libft) : réimplémentation de la libc en C.
