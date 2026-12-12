@@ -4,17 +4,21 @@
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 <img src="https://skillicons.dev/icons?i=c" height="20"> **C** : bas niveau, mémoire, algorithmes<br>
 <img src="https://skillicons.dev/icons?i=py" height="20"> **Python** : scripts, POO, jeux<br>
-<img src="https://skillicons.dev/icons?i=bash" height="20"> **Bash** : automatisation système<br>
-<img src="https://skillicons.dev/icons?i=git" height="20"> **Git** : versions et travail en équipe
+<img src="https://skillicons.dev/icons?i=bash" height="20"> **Bash** : automatisation système
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
-<img src="https://skillicons.dev/icons?i=linux" height="20"> **Linux** : administration, VM, sécurité<br>
+<img src="https://skillicons.dev/icons?i=git" height="20"> **Git** : versions et travail en équipe<br>
+<img src="https://skillicons.dev/icons?i=linux" height="20"> **Linux** : administration, VM, sécurité
+
+</td>
+<td valign="top" width="33%">
+
 <img src="https://skillicons.dev/icons?i=vim" height="20"> **Vim** : éditeur au clavier<br>
 <img src="https://skillicons.dev/icons?i=html" height="20"> **HTML** : structure des pages web
 
