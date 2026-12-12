@@ -18,6 +18,7 @@
 - **[CURSUS]** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) : lecture d'un fichier ligne par ligne.
 - **[CURSUS]** [push_swap](https://github.com/ncancHcnacn/ft_push_swap) : algorithme de tri avec un nombre minimal d'opérations.
 - **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.
+- **[CURSUS]** [Modules Python]() : Modules Python: POO, data, ...
 
 ## 📫 Me contacter
 
