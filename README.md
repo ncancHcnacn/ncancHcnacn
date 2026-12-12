@@ -1,18 +1,16 @@
-# Nicolas — Étudiant à 42 Le Havre
+# Nicolas Canchel — Étudiant à 42 Le Havre
 
 Étudiant en développement, je m'intéresse au C, à Python, au système et à la sécurité.
 
 ## 🛠️ Technologies
 
-| | Techno | En bref |
-|---|---|---|
-| ![C](https://skillicons.dev/icons?i=c) | **C** | Langage bas niveau, base du cursus 42 (mémoire, pointeurs, algorithmes) |
-| ![Python](https://skillicons.dev/icons?i=py) | **Python** | Scripts, POO et jeux (pygame) |
-| ![Bash](https://skillicons.dev/icons?i=bash) | **Bash** | Scripts shell pour automatiser et administrer un système |
-| ![Git](https://skillicons.dev/icons?i=git) | **Git** | Gestion de versions et travail en équipe |
-| ![Linux](https://skillicons.dev/icons?i=linux) | **Linux** | Administration système, VM Debian, services et sécurité |
-| ![Vim](https://skillicons.dev/icons?i=vim) | **Vim** | Éditeur de code au clavier, au quotidien |
-| ![HTML](https://skillicons.dev/icons?i=html) | **HTML** | Structure des pages web |
+<img src="https://skillicons.dev/icons?i=c" height="20"> **C** : bas niveau, mémoire, algorithmes<br>
+<img src="https://skillicons.dev/icons?i=py" height="20"> **Python** : scripts, POO, jeux<br>
+<img src="https://skillicons.dev/icons?i=bash" height="20"> **Bash** : automatisation système<br>
+<img src="https://skillicons.dev/icons?i=git" height="20"> **Git** : versions et travail en équipe<br>
+<img src="https://skillicons.dev/icons?i=linux" height="20"> **Linux** : administration, VM, sécurité<br>
+<img src="https://skillicons.dev/icons?i=vim" height="20"> **Vim** : éditeur au clavier<br>
+<img src="https://skillicons.dev/icons?i=html" height="20"> **HTML** : structure des pages web
 
 ## 📌 Projets
 
