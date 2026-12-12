@@ -10,15 +10,15 @@
 <img src="https://skillicons.dev/icons?i=vim" height="20"> **Vim** : éditeur au clavier<br>
 <img src="https://skillicons.dev/icons?i=html" height="20"> **HTML** : structure des pages web
 
-## 📌 Projets
+<img src="assets/banner.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
-- **[HACKATON]** [TRANSDEV x 42: App Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-HavreMon) : application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention).
+- **[HACKATON]** [TRANSDEV x 42 : App Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) : application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention).
 - **[CURSUS]** [ft_libft](https://github.com/ncancHcnacn/ft_libft) : réimplémentation de la libc en C.
 - **[CURSUS]** [ft_printf](https://github.com/ncancHcnacn/ft_printf) : réimplémentation de printf en C.
 - **[CURSUS]** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) : lecture d'un fichier ligne par ligne.
 - **[CURSUS]** [push_swap](https://github.com/ncancHcnacn/ft_push_swap) : algorithme de tri avec un nombre minimal d'opérations.
 - **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.
-- **[CURSUS]** [Modules Python]() : Modules Python: POO, data, ...
+- **[CURSUS]** Modules Python : POO, data, générateurs, gestion de flux.
 
 ## 📫 Me contacter
 
