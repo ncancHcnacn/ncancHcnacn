@@ -26,14 +26,12 @@
 </table>
 <img src="assets/banner-proj.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
-| Type | Projet | Description | Note |
-|:-----|:-------|:------------|-----:|
-| **HACKATON** | [TRANSDEV Le Havre x 42 : Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) | Application mobile et web pour le personnel de Transdev Le Havre (information, messagerie anonyme chiffrée, santé et prévention). | 🟢 VALIDED |
-| **CURSUS** | [ft_printf](https://github.com/ncancHcnacn/ft_printf) | Réimplémentation de printf en C. | 🟢 100 / 100 |
-| **CURSUS** | [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) | Lecture d'un fichier ligne par ligne. | 🟢 125 / 100 |
-| **CURSUS** | [push_swap](https://github.com/ncancHcnacn/ft_push_swap) | Algorithme de tri avec un nombre minimal d'opérations. | 🟢 125 / 100 |
-| **CURSUS** | [b2br](https://github.com/ncancHcnacn/b2br) | Création d'une machine virtuelle sécurisée. | 🟢 125 / 100 |
-| **CURSUS** | [Modules Python](https://github.com/ncancHcnacn/PythonModule) | POO, data, générateurs, gestion de flux. | 🟢 100 / 100 |
+| **HACKATON** | [TRANSDEV Le Havre x 42 : Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) 🟢 VALIDED |
+| **CURSUS** | [ft_printf](https://github.com/ncancHcnacn/ft_printf) 🟢 100 / 100 |
+| **CURSUS** | [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) 🟢 125 / 100 |
+| **CURSUS** | [push_swap](https://github.com/ncancHcnacn/ft_push_swap) 🟢 125 / 100 |
+| **CURSUS** | [b2br](https://github.com/ncancHcnacn/b2br) 🟢 125 / 100 |
+| **CURSUS** | [Modules Python](https://github.com/ncancHcnacn/PythonModule) 🟢 100 / 100 |
 
 <img src="assets/banner-cont.svg" alt="Contact" width="100%">
 
