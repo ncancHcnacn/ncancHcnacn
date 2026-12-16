@@ -35,7 +35,7 @@
 - **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.
 - **[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, générateurs, gestion de flux.
 
-## 📫 Me contacter
+<img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
 - [Email](mailto:canchel76.nicolas@mail.com)
 - [LinkedIn](https://www.linkedin.com/in/TON-PROFIL)
