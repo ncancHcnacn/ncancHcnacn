@@ -26,12 +26,12 @@
 </table>
 <img src="assets/banner-proj.svg" alt="Projets : cursus, hackathon, personnel" width="100%">
 
-**[HACKATHON]** — [TRANSDEV Le Havre x 42 : Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre)  
-**[CURSUS]** — [ft_printf](https://github.com/ncancHcnacn/ft_printf)		    🟢 100 / 100  
-**[CURSUS]** — [ft_gnl](https://github.com/ncancHcnacn/ft_gnl)                  🟢 125 / 100  
-**[CURSUS]** — [push_swap](https://github.com/ncancHcnacn/ft_push_swap)         🟢 125 / 100  
-**[CURSUS]** — [b2br](https://github.com/ncancHcnacn/b2br)                      🟢 125 / 100  
-**[CURSUS]** — [Modules Python](https://github.com/ncancHcnacn/PythonModule)    🟢 100 / 100  
+**HACKATHON** [TRANSDEV Le Havre x 42 : Mon Espace](https://github.com/ncancHcnacn/TRANSDEV-Le-Havre) *VALIDATED*  
+**CURSUS** [ft_printf](https://github.com/ncancHcnacn/ft_printf) *100 / 100*  
+**CURSUS** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) *125 / 100*  
+**CURSUS** [push_swap](https://github.com/ncancHcnacn/ft_push_swap) *125 / 100*  
+**CURSUS** [b2br](https://github.com/ncancHcnacn/b2br) *125 / 100*  
+**CURSUS** [Modules Python](https://github.com/ncancHcnacn/PythonModule) *100 / 100*  
 
 <img src="assets/banner-cont.svg" alt="Contact" width="100%">
 
