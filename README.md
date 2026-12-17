@@ -7,7 +7,7 @@
 <td valign="top" width="33%">
 
 <img src="https://skillicons.dev/icons?i=c" height="20"> C : bas niveau, mémoire, algorithmes<br>
-<img src="https://skillicons.dev/icons?i=py" height="20"> Python : scripts, POO, jeux<br>
+<img src="https://skillicons.dev/icons?i=py" height="20"> Python : scripts, POO, data<br>
 <img src="https://skillicons.dev/icons?i=bash" height="20"> Bash : automatisation système
 
 </td>
@@ -34,7 +34,7 @@
 **[CURSUS]** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) : lecture d'un fichier ligne par ligne.<br>
 **[CURSUS]** [push_swap](https://github.com/ncancHcnacn/push_swap) : algorithme de tri avec un nombre minimal d'opérations.<br>
 **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.<br>
-**[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/modules-python) : POO, data, générateurs, gestion de flux.
+**[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/modules-python) : POO, data, gestion de data.
 
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
