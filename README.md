@@ -35,6 +35,7 @@
 **[CURSUS]** [push_swap](https://github.com/ncancHcnacn/ft_push_swap) : algorithme de tri.<br>
 **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.<br>
 **[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, gestion de data.
+**[CURSUS]** [A-Maze-ing](https://github.com/ncancHcnacn/A-maze-ing) : Générateur de labyrinthe.
 
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
