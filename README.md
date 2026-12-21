@@ -34,7 +34,7 @@
 **[CURSUS]** [ft_gnl](https://github.com/ncancHcnacn/ft_gnl) : lecture d'un fichier ligne par ligne.<br>
 **[CURSUS]** [push_swap](https://github.com/ncancHcnacn/ft_push_swap) : algorithme de tri avec un nombre minimal d'opérations.<br>
 **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.<br>
-**[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/modules-python) : POO, data, gestion de data.
+**[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, gestion de data.
 
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
