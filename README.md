@@ -37,7 +37,7 @@
 **[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, gestion de data.  
 **[CURSUS]** [A-Maze-ing](https://github.com/ncancHcnacn/A-maze-ing) : Générateur de labyrinthe.  
 
-**[PERSO]** NEt : identité web
+**[PERSO]** NEt
 
 <img src="assets/net_banner.svg" alt="NEt" width="100%">
 
