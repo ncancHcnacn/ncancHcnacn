@@ -36,9 +36,12 @@
 **[CURSUS]** [b2br](https://github.com/ncancHcnacn/b2br) : création d'une machine virtuelle sécurisée.<br>
 **[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, gestion de data.  
 **[CURSUS]** [A-Maze-ing](https://github.com/ncancHcnacn/A-maze-ing) : Générateur de labyrinthe.  
-**[PERSO]** NEt
-<img src="assets/net_banner.svg" alt="NEt" width="80%">
-<sub><i>Créateur et suivi d'idendites numeriques pour secteur restauratif et touristique, en binôme.  </i></sub>  
+
+**[PERSO]** NEt : identité web
+
+<img src="assets/net_banner.svg" alt="NEt" width="100%">
+
+<sub><i>Créateur d'idenditées web, en binôme.</i></sub>
 
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
