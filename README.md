@@ -38,7 +38,7 @@
 **[CURSUS]** [A-Maze-ing](https://github.com/ncancHcnacn/A-maze-ing) : Générateur de labyrinthe.  
 **[PERSO]** NEt
 <img src="assets/net_banner.svg" alt="NEt" width="80%">
-<sub><i>Créateur et suivi d'idendites numeriques pour secteur restauratif et touristique, en binôme.</i></sub>  
+<sub><i>Créateur et suivi d'idendites numeriques pour secteur restauratif et touristique, en binôme.  </i></sub>  
 
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
