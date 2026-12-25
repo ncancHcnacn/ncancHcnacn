@@ -37,6 +37,11 @@
 **[CURSUS]** [Modules Python](https://github.com/ncancHcnacn/PythonModule) : POO, data, gestion de data.  
 **[CURSUS]** [A-Maze-ing](https://github.com/ncancHcnacn/A-maze-ing) : Générateur de labyrinthe.  
 
+**[PERSO]** NEt : identité web
+
+<img src="assets/net_banner.svg" alt="NEt" width="100%">
+<sub><i>Créateur et suivi d'idendites numeriques pour secteur restauratif et touristique, en binôme.</i></sub>
+
 <img src="assets/banner-cont.svg" alt="Contact : email, LinkedIn, GitHub" width="100%">
 
 <p align="center">
@@ -44,3 +49,4 @@
   <a href="https://www.linkedin.com/in/TON_PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/ncancHcnacn"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
+
